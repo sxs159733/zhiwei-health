@@ -1,0 +1,26 @@
+<!-- 侧栏底部的桌面静物插图。书本、杯子和两枝绿叶由不同的路径绘制，适配任意像素密度。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="112" viewBox="0 0 186 112" fill="none">
+ <ellipse cx="92" cy="102" rx="84" ry="5.5" fill="#E5F2ED"/>
+ <!-- 花瓶中交错的嫩叶 -->
+ <g stroke="#67A488" stroke-width="1.5" stroke-linecap="round">
+  <path d="M47 78Q54 39 30 19M46 63Q55 28 77 16M43 62Q37 40 17 37"/>
+ </g>
+ <path d="M40 32Q19 33 21 9Q42 15 40 32Z" fill="#63B490"/>
+ <path d="M42 40Q36 22 47 15Q54 31 42 40ZM58 38Q65 18 86 12Q82 34 58 38Z" fill="#94C888"/>
+ <path d="M37 48Q17 51 9 34Q25 32 37 48ZM53 51Q68 30 82 44Q71 54 53 51Z" fill="#399C81"/>
+ <path d="M51 50Q42 33 59 24Q63 40 51 50Z" fill="#6DC7A5"/>
+ <path d="M28 57h37l-4 30q-1 14-14 14t-15-14Z" fill="#FFC897"/>
+ <path d="M28 57h12q0 36 9 44Q32 103 31 85Z" fill="#F2AC7E"/>
+ <rect x="25" y="55" width="43" height="7" rx="3" fill="#FFD8B8"/>
+ <!-- 两本放平的笔记本和一只温热的马克杯 -->
+ <path d="M65 86h99v15H65a7.5 7.5 0 1 1 0-15" fill="#4BAB97"/>
+ <path d="M74 89h88v9H74a4.5 4.5 0 1 1 0-9" fill="#FCF6DD"/>
+ <path d="M73 74h77a6 6 0 1 1 0 12H73Z" fill="#A3D5C0"/>
+ <path d="M74 76h65a4 4 0 1 1 0 8H74Z" fill="#FFFBEA"/>
+ <path d="M92 77v15l4-3 4 3V77" fill="#F69A64"/>
+ <path d="M132 48q26-5 7 13l-9 3" stroke="#E8AD54" stroke-width="5"/>
+ <path d="M98 43h39q0 31-15 31h-9q-15 0-15-31" fill="#FFD381"/>
+ <ellipse cx="117.5" cy="43" rx="19.5" ry="4" fill="#FFE5AC"/>
+ <ellipse cx="117.5" cy="44" rx="16" ry="2.8" fill="#A87045"/>
+ <path d="M114 33q4-4 0-8t1-9m8 14q4-4 1-8" stroke="#C2D8D2" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
